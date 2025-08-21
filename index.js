@@ -7,10 +7,11 @@ const privacyPolicy = document.getElementById("consent");
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-  console.log("User Data: ", {
+  const userData = {
     "Name: ": name.value,
     "Email: ": email.value,
     "Message: ": message.value,
     "Consent: ": privacyPolicy.value,
-  });
+  };
+  console.log("User Data: ", userData);
 });
